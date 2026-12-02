@@ -1,0 +1,74 @@
+<svg
+  width="32"
+  height="32"
+  viewBox="0 0 32 32"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <defs>
+    <linearGradient id="packet" x1="6" y1="5" x2="24" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Network packet -->
+  <rect
+    x="4"
+    y="5"
+    width="20"
+    height="22"
+    rx="5"
+    fill="url(#packet)"
+  />
+
+  <!-- Packet header -->
+  <rect
+    x="7"
+    y="8"
+    width="14"
+    height="5"
+    rx="2.5"
+    fill="white"
+    fill-opacity="0.22"
+  />
+
+  <!-- DSCP bits -->
+  <circle cx="9" cy="10.5" r="1.2" fill="#FACC15"/>
+  <circle cx="13" cy="10.5" r="1.2" fill="#34D399"/>
+  <circle cx="17" cy="10.5" r="1.2" fill="#FB7185"/>
+
+  <!-- Packet data -->
+  <path
+    d="M8 17H17"
+    stroke="white"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M8 21H14"
+    stroke="white"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.7"
+  />
+
+  <!-- Priority indicator -->
+  <circle
+    cx="24"
+    cy="21"
+    r="6"
+    fill="#111827"
+    stroke="white"
+    stroke-width="1.5"
+  />
+
+  <!-- Priority arrow -->
+  <path
+    d="M24 24V18M24 18L21.5 20.5M24 18L26.5 20.5"
+    stroke="#34D399"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
